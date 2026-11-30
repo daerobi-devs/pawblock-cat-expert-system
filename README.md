@@ -6,7 +6,7 @@
 - **Domain:** Kesehatan Hewan Peliharaan (Feline Health)
 - **Metode AI:** Forward Chaining + Certainty Factor (CF)
 - **Nama Pembuat:** Daerobi
-- **NIM / Kelas:** `[Isi NIM Anda]` / Semester 5 — Teknik Informatika, Universitas Pamulang
+- **NIM / Kelas:** `241011401811` / Semester 5 — Teknik Informatika, Universitas Pamulang
 
 ### Ringkasan Fungsi
 PawBlock adalah aplikasi web Sistem Pakar yang membantu pemilik kucing melakukan skrining awal terhadap **8 penyakit umum pada kucing** berdasarkan **24 gejala klinis** dan **20 aturan produksi (`IF-THEN`)**. Aplikasi memisahkan secara tegas antara Basis Pengetahuan (`knowledge_base/`), Mesin Inferensi (`engine/`), Pengujian (`tests/`), dan Antarmuka Web (`src/`).
