@@ -58,6 +58,12 @@ npm run dev
 ```
 Buka `http://localhost:3000` (atau port yang ditampilkan terminal) melalui browser.
 
+### Menjalankan dengan Docker (Opsional / Siap Hosting)
+```bash
+docker compose up -d --build
+```
+Aplikasi akan berjalan pada port `3000` menggunakan multi-stage `Dockerfile` (Next.js standalone).
+
 ---
 
 ## 3. Basis Pengetahuan (Knowledge Base)
