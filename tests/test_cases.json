@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "total_cases": 8,
+    "description": "Skenario pengujian komprehensif untuk memvalidasi Forward Chaining, kombinasi Certainty Factor, dan penanganan edge-case."
+  },
+  "test_cases": [
+    {
+      "id": "TC01",
+      "name": "Panleukopenia Akut (Multi-Rule CF Combine)",
+      "description": "Kucing muntah hebat, diare cair, demam/lemas total, dan tanda dehidrasi.",
+      "inputs": [
+        { "code": "G01", "cf_user": 1.0 },
+        { "code": "G02", "cf_user": 0.8 },
+        { "code": "G03", "cf_user": 0.8 },
+        { "code": "G23", "cf_user": 0.8 }
+      ],
+      "expected_status": "OK",
+      "expected_top_disease": "P01",
+      "expected_fired_rules": ["R01", "R02", "R03"]
+    },
+    {
+      "id": "TC02",
+      "name": "Flu Kucing / Calicivirus (Kombinasi 3 Rule)",
+      "description": "Bersin berulang, mata belekan, sariawan lidah, dan napas berbunyi.",
+      "inputs": [
+        { "code": "G07", "cf_user": 1.0 },
+        { "code": "G08", "cf_user": 0.8 },
+        { "code": "G09", "cf_user": 0.8 },
+        { "code": "G24", "cf_user": 0.6 }
+      ],
+      "expected_status": "OK",
+      "expected_top_disease": "P02",
+      "expected_fired_rules": ["R04", "R05", "R06"]
+    },
+    {
+      "id": "TC03",
+      "name": "FLUTD Darurat Saluran Kemih",
+      "description": "Bolak-balik litter box mengejan tanpa urin keluar, mengeong kesakitan, dan bercak darah.",
+      "inputs": [
+        { "code": "G10", "cf_user": 1.0 },
+        { "code": "G11", "cf_user": 1.0 },
+        { "code": "G12", "cf_user": 0.8 }
+      ],
+      "expected_status": "OK",
+      "expected_top_disease": "P03",
+      "expected_fired_rules": ["R07", "R08", "R09"]
+    },
+    {
+      "id": "TC04",
+      "name": "Scabies vs Ear Mites (Komplikasi 2 Penyakit)",
+      "description": "Kucing mengalami kerak tebal di tepi telinga (Scabies) sekaligus kotoran hitam bubuk kopi di dalam telinga (Ear Mites).",
+      "inputs": [
+        { "code": "G13", "cf_user": 0.8 },
+        { "code": "G14", "cf_user": 1.0 },
+        { "code": "G17", "cf_user": 0.8 },
+        { "code": "G18", "cf_user": 0.8 }
+      ],
+      "expected_status": "OK",
+      "expected_top_disease": "P04",
+      "expected_fired_rules": ["R10", "R11", "R14"]
+    },
+    {
+      "id": "TC05",
+      "name": "Ringworm (Jamur Kulit) dengan Keyakinan Ragu",
+      "description": "Pengguna melihat pitak bulat bersisik dan serpihan ketombe dengan tingkat keyakinan cukup/ragu.",
+      "inputs": [
+        { "code": "G15", "cf_user": 0.6 },
+        { "code": "G16", "cf_user": 0.4 }
+      ],
+      "expected_status": "OK",
+      "expected_top_disease": "P05",
+      "expected_fired_rules": ["R12", "R13"]
+    },
+    {
+      "id": "TC06",
+      "name": "Cacingan & Radang Gusi (Multi-Diagnosis)",
+      "description": "Perut buncit + terlihat cacing di feses, disertai bau mulut menyengat dan gusi bengkak.",
+      "inputs": [
+        { "code": "G04", "cf_user": 0.8 },
+        { "code": "G05", "cf_user": 1.0 },
+        { "code": "G20", "cf_user": 0.8 },
+        { "code": "G21", "cf_user": 0.8 }
+      ],
+      "expected_status": "OK",
+      "expected_top_disease": "P07",
+      "expected_fired_rules": ["R16", "R18", "R19"]
+    },
+    {
+      "id": "TC07",
+      "name": "Edge Case: Input Kosong (Validasi Error)",
+      "description": "Pengguna menekan tombol skrining tanpa memilih satu pun gejala.",
+      "inputs": [],
+      "expected_status": "EMPTY_INPUT",
+      "expected_top_disease": null,
+      "expected_fired_rules": []
+    },
+    {
+      "id": "TC08",
+      "name": "Edge Case: Tidak Ada Aturan yang Cocok (No Match)",
+      "description": "Pengguna hanya memilih 1 gejala umum (G06: bulu kusam) yang belum memenuhi premis lengkap aturan manapun.",
+      "inputs": [
+        { "code": "G06", "cf_user": 0.8 }
+      ],
+      "expected_status": "NO_MATCH",
+      "expected_top_disease": null,
+      "expected_fired_rules": []
+    }
+  ]
+}

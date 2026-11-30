@@ -1,0 +1,169 @@
+{
+  "metadata": {
+    "method": "Forward Chaining + Certainty Factor (CF)",
+    "total_rules": 20,
+    "cf_formula": "CF_rule = cf_pakar * min(CF_user_premises); CF_combine = CF1 + CF2 * (1 - CF1)"
+  },
+  "rules": [
+    {
+      "code": "R01",
+      "premises": ["G01", "G02", "G03"],
+      "operator": "AND",
+      "conclusion": "P01",
+      "cf_pakar": 0.90,
+      "explanation": "Kombinasi muntah berulang, diare parah berbau menyengat, dan demam/lemas berat merupakan trias klinis utama Feline Panleukopenia."
+    },
+    {
+      "code": "R02",
+      "premises": ["G01", "G02", "G23"],
+      "operator": "AND",
+      "conclusion": "P01",
+      "cf_pakar": 0.85,
+      "explanation": "Muntah dan diare disertai tanda dehidrasi cepat mengindikasikan infeksi saluran cerna akut seperti Panleukopenia."
+    },
+    {
+      "code": "R03",
+      "premises": ["G01", "G03"],
+      "operator": "AND",
+      "conclusion": "P01",
+      "cf_pakar": 0.65,
+      "explanation": "Muntah berulang disertai demam tinggi dan hilang nafsu makan total menjadi indikasi awal infeksi sistemik Panleukopenia."
+    },
+    {
+      "code": "R04",
+      "premises": ["G07", "G08"],
+      "operator": "AND",
+      "conclusion": "P02",
+      "cf_pakar": 0.85,
+      "explanation": "Bersin berulang disertai ingus dan mata berair/belekan adalah gejala klasik infeksi saluran pernapasan atas (Flu Kucing)."
+    },
+    {
+      "code": "R05",
+      "premises": ["G07", "G09"],
+      "operator": "AND",
+      "conclusion": "P02",
+      "cf_pakar": 0.85,
+      "explanation": "Bersin disertai sariawan di lidah atau mulut sangat khas mengarah pada infeksi Feline Calicivirus (Flu Kucing)."
+    },
+    {
+      "code": "R06",
+      "premises": ["G07", "G24"],
+      "operator": "AND",
+      "conclusion": "P02",
+      "cf_pakar": 0.75,
+      "explanation": "Hidung berlendir disertai napas berbunyi atau bernapas lewat mulut menandakan kongesti saluran pernapasan atas."
+    },
+    {
+      "code": "R07",
+      "premises": ["G10", "G11"],
+      "operator": "AND",
+      "conclusion": "P03",
+      "cf_pakar": 0.90,
+      "explanation": "Sering mengejan di litter box dengan urin sedikit disertai mengeong kesakitan adalah bukti primer FLUTD / sumbatan kemih."
+    },
+    {
+      "code": "R08",
+      "premises": ["G10", "G12"],
+      "operator": "AND",
+      "conclusion": "P03",
+      "cf_pakar": 0.85,
+      "explanation": "Kesulitan buang air kecil disertai urin kemerahan (hematuria) menunjukkan peradangan atau kristal di kandung kemih."
+    },
+    {
+      "code": "R09",
+      "premises": ["G11", "G12"],
+      "operator": "AND",
+      "conclusion": "P03",
+      "cf_pakar": 0.80,
+      "explanation": "Nyeri saat berkemih dan pipis berdarah di luar litter box mengindikasikan iritasi saluran kemih bawah."
+    },
+    {
+      "code": "R10",
+      "premises": ["G13", "G14"],
+      "operator": "AND",
+      "conclusion": "P04",
+      "cf_pakar": 0.90,
+      "explanation": "Gatal hebat pada wajah/telinga disertai kerak tebal kekuningan di tepi daun telinga merupakan tanda patognomonik Scabies."
+    },
+    {
+      "code": "R11",
+      "premises": ["G14"],
+      "operator": "SINGLE",
+      "conclusion": "P04",
+      "cf_pakar": 0.70,
+      "explanation": "Adanya kerak tebal dan berkeriput pada tepi telinga atau hidung secara tunggal sudah kuat mengarah pada infestasi tungau Scabies."
+    },
+    {
+      "code": "R12",
+      "premises": ["G15", "G16"],
+      "operator": "AND",
+      "conclusion": "P05",
+      "cf_pakar": 0.90,
+      "explanation": "Kerontokan bulu berbentuk melingkar (pitak) bersisik yang menyebar dengan serpihan ketombe adalah ciri utama infeksi jamur Ringworm."
+    },
+    {
+      "code": "R13",
+      "premises": ["G15"],
+      "operator": "SINGLE",
+      "conclusion": "P05",
+      "cf_pakar": 0.75,
+      "explanation": "Lesi pitak melingkar dengan tepi kemerahan merupakan gejala khas Dermatophytosis (Ringworm)."
+    },
+    {
+      "code": "R14",
+      "premises": ["G17", "G18"],
+      "operator": "AND",
+      "conclusion": "P06",
+      "cf_pakar": 0.90,
+      "explanation": "Kebiasaan menggelengkan kepala disertai kotoran telinga hitam kering seperti bubuk kopi adalah tanda khas Ear Mites."
+    },
+    {
+      "code": "R15",
+      "premises": ["G18", "G19"],
+      "operator": "AND",
+      "conclusion": "P06",
+      "cf_pakar": 0.85,
+      "explanation": "Kotoran telinga gelap mirip bubuk kopi disertai bau dan lecet di belakang telinga menunjukkan infestasi tungau telinga."
+    },
+    {
+      "code": "R16",
+      "premises": ["G04", "G05"],
+      "operator": "AND",
+      "conclusion": "P07",
+      "cf_pakar": 0.95,
+      "explanation": "Perut membuncit namun kurus disertai temuan langsung cacing pada anus/feses memastikan infeksi Cacingan."
+    },
+    {
+      "code": "R17",
+      "premises": ["G04", "G06"],
+      "operator": "AND",
+      "conclusion": "P07",
+      "cf_pakar": 0.75,
+      "explanation": "Perut buncit disertai bulu kusam dan penurunan berat badan mengindikasikan gangguan penyerapan nutrisi akibat parasit usus."
+    },
+    {
+      "code": "R18",
+      "premises": ["G05"],
+      "operator": "SINGLE",
+      "conclusion": "P07",
+      "cf_pakar": 0.85,
+      "explanation": "Terlihatnya segmen cacing di sekitar anus atau feses adalah bukti visual langsung adanya parasit cacing."
+    },
+    {
+      "code": "R19",
+      "premises": ["G20", "G21"],
+      "operator": "AND",
+      "conclusion": "P08",
+      "cf_pakar": 0.90,
+      "explanation": "Bau mulut menyengat dengan air liur menetes disertai gusi merah bengkak menandakan peradangan Gingivitis/Stomatitis."
+    },
+    {
+      "code": "R20",
+      "premises": ["G21", "G22"],
+      "operator": "AND",
+      "conclusion": "P08",
+      "cf_pakar": 0.85,
+      "explanation": "Gusi bengkak/mudah berdarah disertai perilaku enggan mengunyah meski lapar menunjukkan nyeri rongga mulut akibat radang gusi."
+    }
+  ]
+}

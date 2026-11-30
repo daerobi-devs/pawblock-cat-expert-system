@@ -1,0 +1,112 @@
+{
+  "metadata": {
+    "total_diseases": 8,
+    "disclaimer": "Hasil ini merupakan skrining awal edukatif berbasis aturan, BUKAN diagnosis medis final. Segera konsultasikan ke dokter hewan berlisensi."
+  },
+  "diseases": [
+    {
+      "code": "P01",
+      "name": "Feline Panleukopenia (Distemper Kucing)",
+      "category": "Infeksi Virus Darurat",
+      "urgency": "Darurat (Segera ke Dokter Hewan)",
+      "description": "Infeksi virus parvovirus kucing yang sangat menular dan menyerang saluran pencernaan serta sel darah putih, berisiko tinggi menyebabkan dehidrasi berat dan fatal terutama pada anak kucing yang belum divaksin.",
+      "first_aid": [
+        "SEGERA bawa ke klinik dokter hewan dalam hitungan jam untuk terapi cairan infus dan perawatan intensif.",
+        "Isolasi kucing dari kucing lain di rumah karena virus ini sangat mudah menular melalui wadah makan dan litter box.",
+        "Jangan memaksa memberi makan padat saat muntah hebat; jaga tubuh kucing tetap hangat."
+      ],
+      "reference": "Cornell Feline Health Center - Feline Panleukopenia"
+    },
+    {
+      "code": "P02",
+      "name": "Feline Upper Respiratory Infection (Flu Kucing / Calicivirus-Herpesvirus)",
+      "category": "Infeksi Saluran Pernapasan",
+      "urgency": "Tinggi",
+      "description": "Infeksi saluran pernapasan atas pada kucing yang umumnya disebabkan Feline Herpesvirus-1 (FHV-1) atau Feline Calicivirus (FCV), ditandai bersin, mata berair, hingga sariawan mulut.",
+      "first_aid": [
+        "Bersihkan cairan hidung dan kotoran mata secara lembut menggunakan kapas dibasahi air hangat.",
+        "Tawarkan makanan basah beraroma kuat yang dihangatkan sedikit agar nafsu makan tetap terjaga.",
+        "Periksakan ke dokter hewan untuk evaluasi antivirus/antibiotik sekunder jika tidak membaik dalam 24-48 jam."
+      ],
+      "reference": "MSD Veterinary Manual - Feline Respiratory Disease Complex"
+    },
+    {
+      "code": "P03",
+      "name": "FLUTD (Feline Lower Urinary Tract Disease / Gangguan Saluran Kemih)",
+      "category": "Gangguan Saluran Kemih",
+      "urgency": "Darurat (Segera ke Dokter Hewan)",
+      "description": "Gangguan kandung kemih atau penyumbatan uretra akibat kristal urin, batu saluran kemih, atau peradangan (FIC). Pada kucing jantan, sumbatan total adalah kondisi gawat darurat medis.",
+      "first_aid": [
+        "Jika kucing tidak mengeluarkan urin sama sekali selama lebih dari 12-24 jam, SEGERA bawa ke IGD dokter hewan.",
+        "Jangan menekan perut atau kandung kemih kucing secara manual.",
+        "Setelah penanganan medis, tingkatkan asupan air minum (wet food / water fountain) sesuai anjuran dokter."
+      ],
+      "reference": "Cornell Feline Health Center - FLUTD"
+    },
+    {
+      "code": "P04",
+      "name": "Scabies Kucing (Notoedric Mange)",
+      "category": "Parasit Kulit",
+      "urgency": "Sedang",
+      "description": "Penyakit kulit menular akibat tungau mikroskopis Notoedres cati yang menggali lapisan kulit, menimbulkan gatal ekstrem dan kerak tebal khas di tepi daun telinga serta wajah.",
+      "first_aid": [
+        "Pisahkan sementara dari hewan peliharaan lain dan cuci tangan bersih setelah menyentuh kucing.",
+        "Hindari mengoleskan salep kulit manusia atau obat antikutu anjing (permetrin beracun bagi kucing).",
+        "Bawa ke dokter hewan untuk pemberian obat antiparasit spot-on (seperti selamectin) yang aman."
+      ],
+      "reference": "MSD Veterinary Manual - Mange in Cats"
+    },
+    {
+      "code": "P05",
+      "name": "Ringworm (Dermatophytosis / Jamur Kulit)",
+      "category": "Infeksi Jamur",
+      "urgency": "Sedang",
+      "description": "Infeksi jamur kulit (umumnya Microsporum canis) yang bersifat zoonosis (dapat menular ke manusia), ditandai pitak berbentuk melingkar dengan kulit bersisik.",
+      "first_aid": [
+        "Jaga kebersihan kandang, kasur, dan sisir kucing dengan disinfektan aman hewan.",
+        "Gunakan sarung tangan saat menangani lesi jamur dan segera cuci tangan agar tidak menular.",
+        "Konsultasikan ke dokter hewan untuk pemeriksaan lampu Wood/kultur jamur serta terapi antijamur topikal atau oral."
+      ],
+      "reference": "Cornell Feline Health Center - Ringworm"
+    },
+    {
+      "code": "P06",
+      "name": "Ear Mites (Otodectes cynotis / Tungau Telinga)",
+      "category": "Parasit Telinga",
+      "urgency": "Sedang",
+      "description": "Infestasi tungau parasit di dalam saluran telinga kucing yang memicu iritasi hebat, kebiasaan menggelengkan kepala, dan penumpukan kotoran hitam kering seperti bubuk kopi.",
+      "first_aid": [
+        "Jangan membersihkan telinga kucing terlalu dalam menggunakan cotton bud manusia karena berisiko merusak gendang telinga.",
+        "Gunakan pembersih telinga khusus kucing bagian luar saja sambil menunggu pemeriksaan dokter.",
+        "Periksakan ke dokter hewan untuk obat tetes telinga atau antiparasit spot-on yang menuntaskan siklus tungau."
+      ],
+      "reference": "International Cat Care - Ear Mites in Cats"
+    },
+    {
+      "code": "P07",
+      "name": "Cacingan (Helminthiasis / Parasit Usus)",
+      "category": "Parasit Pencernaan",
+      "urgency": "Sedang",
+      "description": "Infestasi cacing parasit (cacing gelang, cacing pita, atau cacing tambang) di saluran pencernaan yang menyerap nutrisi, membuat perut buncit namun tubuh kurus dan bulu kusam.",
+      "first_aid": [
+        "Timbang berat badan kucing secara akurat sebelum memberikan obat cacing khusus kucing sesuai dosis.",
+        "Bersihkan litter box setiap hari dan kendalikan kutu bulu (karena kutu merupakan inang perantara cacing pita).",
+        "Konsultasikan jadwal deworming rutin (tiap 3 bulan) dengan dokter hewan."
+      ],
+      "reference": "Cornell Feline Health Center - Gastrointestinal Parasites"
+    },
+    {
+      "code": "P08",
+      "name": "Gingivitis / Feline Chronic Gingivostomatitis (Radang Gusi & Mulut)",
+      "category": "Kesehatan Gigi & Mulut",
+      "urgency": "Tinggi",
+      "description": "Peradangan parah pada jaringan gusi dan rongga mulut akibat penumpukan plak/karang gigi atau respons imun berlebih, menimbulkan nyeri tajam saat mengunyah dan bau mulut menyengat.",
+      "first_aid": [
+        "Sajikan makanan basah bertekstur lembut (pate/mousse) agar kucing tidak kesakitan saat makan.",
+        "Jangan memberi obat pereda nyeri manusia (parasetamol/ibuprofen sangat beracun bagi kucing).",
+        "Jadwalkan pemeriksaan rongga mulut dan pembersihan karang gigi (scaling) ke dokter hewan."
+      ],
+      "reference": "MSD Veterinary Manual - Oral Inflammation in Cats"
+    }
+  ]
+}

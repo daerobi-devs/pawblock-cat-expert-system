@@ -1,0 +1,133 @@
+{
+  "metadata": {
+    "domain": "Skrining Awal Penyakit Kucing (Feline Health)",
+    "total_symptoms": 24,
+    "references": [
+      "Cornell Feline Health Center - Cat Health Topics",
+      "MSD / Merck Veterinary Manual - Feline Diseases",
+      "International Cat Care - Cat Health Advice"
+    ]
+  },
+  "symptoms": [
+    {
+      "code": "G01",
+      "category": "Pencernaan & Umum",
+      "question": "Kucing muntah berulang kali (cairan bening, busa kuning, atau makanan belum tercerna)"
+    },
+    {
+      "code": "G02",
+      "category": "Pencernaan & Umum",
+      "question": "Diare parah (feses cair, berbau sangat menyengat, atau disertai bercak darah)"
+    },
+    {
+      "code": "G03",
+      "category": "Pencernaan & Umum",
+      "question": "Demam tinggi, sangat lemas (letargi), dan menolak makan maupun minum total"
+    },
+    {
+      "code": "G04",
+      "category": "Pencernaan & Umum",
+      "question": "Perut terlihat membuncit (pot-belly) meski badan terasa kurus atau tulang punggung menonjol"
+    },
+    {
+      "code": "G05",
+      "category": "Pencernaan & Umum",
+      "question": "Terlihat cacing seperti butiran beras atau benang putih di sekitar anus maupun feses"
+    },
+    {
+      "code": "G06",
+      "category": "Pencernaan & Umum",
+      "question": "Bulu tampak kusam, kasar, dan berat badan turun meski nafsu makan masih ada"
+    },
+    {
+      "code": "G07",
+      "category": "Pernapasan & Mata",
+      "question": "Bersin-bersin berulang dan keluar cairan/ingus dari hidung (bening atau kental kehijauan)"
+    },
+    {
+      "code": "G08",
+      "category": "Pernapasan & Mata",
+      "question": "Mata berair terus-menerus, merah, bengkak, atau tertutup kotoran mata (belekan)"
+    },
+    {
+      "code": "G09",
+      "category": "Pernapasan & Mata",
+      "question": "Terdapat sariawan/luka di lidah atau langit-langit mulut sehingga kucing kesulitan makan"
+    },
+    {
+      "code": "G10",
+      "category": "Saluran Kemih",
+      "question": "Sering bolak-balik ke kotak pasir (litter box) dan mengejan lama, tetapi urin keluar sedikit atau tidak keluar sama sekali"
+    },
+    {
+      "code": "G11",
+      "category": "Saluran Kemih",
+      "question": "Mengeong kesakitan saat mencoba buang air kecil atau menjilati area kelamin secara berlebihan"
+    },
+    {
+      "code": "G12",
+      "category": "Saluran Kemih",
+      "question": "Urin berwarna kemerahan (bercampur darah) atau kucing tiba-tiba pipis di luar litter box"
+    },
+    {
+      "code": "G13",
+      "category": "Kulit & Bulu",
+      "question": "Gatal hebat sehingga kucing terus menggaruk area tepi telinga, wajah, atau leher sampai luka"
+    },
+    {
+      "code": "G14",
+      "category": "Kulit & Bulu",
+      "question": "Muncul kerak tebal berwarna kekuningan/abu-abu yang keras dan berkeriput di tepi daun telinga atau hidung"
+    },
+    {
+      "code": "G15",
+      "category": "Kulit & Bulu",
+      "question": "Kerontokan bulu berbentuk bulat/melingkar (pitak) dengan kulit bersisik atau kemerahan di tepinya"
+    },
+    {
+      "code": "G16",
+      "category": "Kulit & Bulu",
+      "question": "Muncul bercak kerontokan bulu yang menyebar di wajah, kaki depan, atau ekor dengan serpihan seperti ketombe"
+    },
+    {
+      "code": "G17",
+      "category": "Telinga",
+      "question": "Kucing sering menggeleng-gelengkan kepala atau memiringkan kepala ke satu sisi"
+    },
+    {
+      "code": "G18",
+      "category": "Telinga",
+      "question": "Di dalam lubang telinga terdapat kotoran berwarna cokelat tua hingga hitam kering mirip bubuk kopi"
+    },
+    {
+      "code": "G19",
+      "category": "Telinga",
+      "question": "Telinga berbau tidak sedap dan area belakang telinga lecet akibat sering digaruk"
+    },
+    {
+      "code": "G20",
+      "category": "Mulut & Gigi",
+      "question": "Bau mulut sangat menyengat (halitosis) disertai air liur menetes terus-menerus (drooling)"
+    },
+    {
+      "code": "G21",
+      "category": "Mulut & Gigi",
+      "question": "Gusi terlihat merah menyala, bengkak, atau mudah berdarah di sepanjang garis gigi"
+    },
+    {
+      "code": "G22",
+      "category": "Mulut & Gigi",
+      "question": "Kucing tampak lapar dan mendekati mangkuk makanan, namun langsung mundur atau mengunyah dengan satu sisi mulut"
+    },
+    {
+      "code": "G23",
+      "category": "Pencernaan & Umum",
+      "question": "Tanda dehidrasi (kulit tengkuk lambat kembali saat dicubit lembut dan gusi terasa kering)"
+    },
+    {
+      "code": "G24",
+      "category": "Pernapasan & Mata",
+      "question": "Napas terdengar berbunyi (grok-grok) atau kucing bernapas lewat mulut karena hidung tersumbat"
+    }
+  ]
+}
